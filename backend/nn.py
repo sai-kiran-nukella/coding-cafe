@@ -31,13 +31,15 @@ class Net:
                 m *= 0.9; m += 0.1 * G
                 v *= 0.999; v += 0.001 * G * G
                 P -= lr * (m / (1 - 0.9 ** self.t)) / (np.sqrt(v / (1 - 0.999 ** self.t)) + 1e-8)
-        return float(np.mean(np.sum(err ** 2, axis=1)) / 2)
+        absolute = np.abs(err)
+        loss = .5 * err**2 if delta is None else np.where(absolute <= delta, .5 * err**2, delta * (absolute - .5 * delta))
+        return float(loss.sum(axis=1).mean())
 
     def epoch(self, X, Y, lr, batch=64, rng=None, delta=None):
         rng, Y = rng or np.random.default_rng(0), Y.reshape(len(X), -1)
         idx = rng.permutation(len(X))
         ls = [self.step(X[j], Y[j], lr, delta) for j in (idx[s:s + batch] for s in range(0, len(X), batch))]
-        self.losses.append(float(np.mean(ls)))
+        self.losses.append(float(np.average(ls, weights=[len(idx[s:s + batch]) for s in range(0, len(X), batch)])))
         return self.losses[-1]
 
     def fit(self, X, Y, epochs=120, lr=0.01, batch=64, rng=None, delta=None):
