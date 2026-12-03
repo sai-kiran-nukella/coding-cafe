@@ -1,0 +1,278 @@
+{
+  "title": "Daily Prices of Market Yard Commodities in Telangana",
+  "dataset_id": "ffbdd40f-573f-4160-9bea-3fba961834c5",
+  "catalogue_url": "https://data.telangana.gov.in/dataset/daily-prices-market-yard-commodities-telangana",
+  "catalogue_api": "https://data.telangana.gov.in/api/1/search?fulltext=market%20prices",
+  "catalogue_licence_label": "Open Government License, India",
+  "publisher": "Telangana Open Data, Agricultural Marketing and Co-operation Department",
+  "filter": {
+    "AmcCode": "367",
+    "AmcName": "Gudimalkapur",
+    "YardCode": "1571",
+    "YardName": "Gudumalkapur",
+    "CommCode": "114",
+    "CommName": "Tomato",
+    "VarityCode": "114",
+    "VarityName": "Common"
+  },
+  "requested_months": [
+    "2023-01",
+    "2026-10"
+  ],
+  "price_definition": "Reported wholesale modal price, rupees per quintal",
+  "arrivals_definition": "Arrivals in quintals",
+  "summary": {
+    "reports": 1313,
+    "first": "2023-01-01",
+    "last": "2026-10-31",
+    "span_calendar_days_inclusive": 1400,
+    "weekday_reports": 938,
+    "calendar_weekdays_in_span": 1000,
+    "longest_gap_between_reports_days": 5,
+    "rows_with_arrivals": 1313,
+    "conflicting_dates_excluded": [],
+    "matching_source_rows": 1325,
+    "invalid_price_rows_excluded": 12
+  },
+  "csv_sha256": "84b462cfc91552a2b815dc0eb9f9994ba20b75f3c3a5e091d34cf17ae4d9dd16",
+  "files": [
+    {
+      "month": "2023-01",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-01-2023_31-01-2023.csv",
+      "sha256": "2f5e2289f6719b2a19051a97208f52e94e6ec3571598ab80850b8da6935a682c"
+    },
+    {
+      "month": "2023-02",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-02-2023_28-02-2023.csv",
+      "sha256": "10df5843e0c7222ec2e6137911edd7ba1988367ec05427c3415f5624b2d1c6e0"
+    },
+    {
+      "month": "2023-03",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-03-2023_31-03-2023.csv",
+      "sha256": "560048ef81cce6a9bb92fb772950dd4a7c7aa77e40badd54583ee5ee0ba173b9"
+    },
+    {
+      "month": "2023-04",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-04-2023_30-04-2023.csv",
+      "sha256": "72b491f47a44dd2e29f476bd3552db3444bdb303f9900147fffd618ec40823f0"
+    },
+    {
+      "month": "2023-05",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-05-2023_31-05-2023.csv",
+      "sha256": "3f17b651ea6df63e4a41b23600d0a51c9a4795ac38ed1bf5292b3a3ba7da4cf2"
+    },
+    {
+      "month": "2023-06",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-06-2023_30-06-2023.csv",
+      "sha256": "ee2964a007095b4b03d675bc3a1451394568e71369a001bf45378932db877014"
+    },
+    {
+      "month": "2023-07",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-07-2023_31-07-2023.csv",
+      "sha256": "f0654bc15e78b8b6ee9f7be1409f5388b6c704b980d4c8b71443edb24ca52838"
+    },
+    {
+      "month": "2023-08",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-08-2023_31-08-2023.csv",
+      "sha256": "405c45c8b5c13eb786c4d38f14fc94acd337b75bc97290e0fbbff7263a586e28"
+    },
+    {
+      "month": "2023-09",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-09-2023_30-09-2023.csv",
+      "sha256": "39e56442c889ca0c66ea42beb484daa31811b5f1aa592d1cb5916f471b13f6af"
+    },
+    {
+      "month": "2023-10",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-10-2023_31-10-2023.csv",
+      "sha256": "151fe6cde64489056251aac9669c24c51cfc1aab547e9fe15ffdc90f3ac16526"
+    },
+    {
+      "month": "2023-11",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-11-2023_30-11-2023.csv",
+      "sha256": "e9f29a877a72a9de205528844e6b0b57146d718ebde11400735223ef2ee12c5f"
+    },
+    {
+      "month": "2023-12",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-12-2023_31-12-2023.csv",
+      "sha256": "58d9aed0ec9ecc8ee4fc3670baf6bc84aa857d37600430e4f4a7a93756161580"
+    },
+    {
+      "month": "2024-01",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-01-2024_31-01-2024.csv",
+      "sha256": "1b0dd1c707fafe3718ebcea8f68a41e96b07fb888cb631764137c6f68e542ee5"
+    },
+    {
+      "month": "2024-02",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-02-2024_29-02-2024.csv",
+      "sha256": "aa01eeb7cfe812f6f083ffa2ad40b382ed5d4740b8921db1e1b1d502be44de30"
+    },
+    {
+      "month": "2024-03",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-03-2024_31-03-2024.csv",
+      "sha256": "e55c69437003406ba35fdd176cca63720f12b30089db289702891e52acc9009c"
+    },
+    {
+      "month": "2024-04",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-04-2024_30-04-2024.csv",
+      "sha256": "49b423f9bce83b0c258d5549f3c33bce049d7217404cf656b01d9bf75b6bc145"
+    },
+    {
+      "month": "2024-05",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-05-2024_31-05-2024.csv",
+      "sha256": "51b2abe013759aac9e337987db3e6fc218c4ccb8a6ace8f2b6cab82ae64c03df"
+    },
+    {
+      "month": "2024-06",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-06-2024_30-06-2024.csv",
+      "sha256": "dd3b1ea32a247db51c844efa9ec5a0aa7b9a9b283e835710219954be05af4344"
+    },
+    {
+      "month": "2024-07",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-07-2024_31-07-2024.csv",
+      "sha256": "6b950f9f517cdd8c851ce92b4c667fbaa18b74ae9fb42db131b8188b6f0eab80"
+    },
+    {
+      "month": "2024-08",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-08-2024_31-08-2024.csv",
+      "sha256": "cf57167be6c9e000d56761010dd5ae1bf4db3bc4dbe1038c413ab968e16817d1"
+    },
+    {
+      "month": "2024-09",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-09-2024_30-09-2024.csv",
+      "sha256": "e7f933767e1c6c9db2f027be010ef254a9b63e9c25f902970d49c563000a51fd"
+    },
+    {
+      "month": "2024-10",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-10-2024_31-10-2024.csv",
+      "sha256": "bb2bac832f335b2ca5dffac9fbad21c6273806e012107118d48e24b7ceefb448"
+    },
+    {
+      "month": "2024-11",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-11-2024_30-11-2024.csv",
+      "sha256": "b42277a0637a32dd463c323eda2073445efc7d1c90e50a502216e37fb5c178f2"
+    },
+    {
+      "month": "2024-12",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-12-2024_31-12-2024.csv",
+      "sha256": "9afa1c745a49ed40f6c286d7c8a8b04845cfb8e506dbe09dedfb2297107ac3f9"
+    },
+    {
+      "month": "2025-01",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-01-2025_31-01-2025.csv",
+      "sha256": "10899b37183392be88fc3a2e276a337b639d0d2db3f7c3192d76861ef7f8387e"
+    },
+    {
+      "month": "2025-02",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-02-2025_28-02-2025.csv",
+      "sha256": "303e9d783b316f9290ddab12b3ca7ab465e9a43d8f6d5160c6d1cfd33f054f01"
+    },
+    {
+      "month": "2025-03",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-03-2025_31-03-2025.csv",
+      "sha256": "3eb7404639896531809301cacb005af48160e51da95fcdd3ba7fc758cc1bc2eb"
+    },
+    {
+      "month": "2025-04",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-04-2025_30-04-2025.csv",
+      "sha256": "46cfbba33cd02366a6c273b480d266bf6d774948dc918f7247741e0ac24faea4"
+    },
+    {
+      "month": "2025-05",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-05-2025_31-05-2025.csv",
+      "sha256": "90184dd04bc5a6165d7e23fba9314ba6743343c7a0b2b9db18c83c8ef1ea5095"
+    },
+    {
+      "month": "2025-06",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-06-2025_30-06-2025.csv",
+      "sha256": "bd5fd0a6a5646757fbc1c6d9f12a64928e26278336069aaea5cf1684953df47f"
+    },
+    {
+      "month": "2025-07",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-07-2025_31-07-2025.csv",
+      "sha256": "b97278db71c0adbc7a3e617d9172ac737f2687d87d093d6c2d3dcea0ebd55bae"
+    },
+    {
+      "month": "2025-08",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-08-2025_31-08-2025.csv",
+      "sha256": "429fbcf15cecd555044b50534cf4c4ee8e9b1c2a782aafa027a671446821c5f1"
+    },
+    {
+      "month": "2025-09",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-09-2025_30-09-2025.csv",
+      "sha256": "fea27d8c89e42ef04c60378083c2bd177b571bf9f7fd66f9caf51963675188c8"
+    },
+    {
+      "month": "2025-10",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-10-2025_31-10-2025.csv",
+      "sha256": "9a509129bdaf1f13df544dc4f7a14b3d5d7203082eb55ded213e7548e8dad170"
+    },
+    {
+      "month": "2025-11",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-11-2025_30-11-2025.csv",
+      "sha256": "95f59b23d89c5737ebd45500b2f3ff767a35f113dd57b9011d292dbf131d2342"
+    },
+    {
+      "month": "2025-12",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-12-2025_31-12-2025.csv",
+      "sha256": "3e3c0490f8f04847ee88c45cbabc613a6e66e76300fc00c977da2526f14871d9"
+    },
+    {
+      "month": "2026-01",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-01-2026_31-01-2026.csv",
+      "sha256": "32faf552a7ccda77f9a170a2a32044134f3bc088fb43156d19e3e3fdf4ec59db"
+    },
+    {
+      "month": "2026-02",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-02-2026_28-02-2026.csv",
+      "sha256": "44bdc31246877e07a4ccb79cc3ee50c0d10f3cbbde0e7a0e5841e38c201cb09d"
+    },
+    {
+      "month": "2026-03",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-03-2026_31-03-2026.csv",
+      "sha256": "29144602bdff506ddb013ff4de2ba67ffe3deea22575a6e859d61dc50d084096"
+    },
+    {
+      "month": "2026-04",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-04-2026_30-04-2026.csv",
+      "sha256": "0a3fa1c634317469ad2cb7af92aa1927344b50f3bcbb9dc255f08188519ea325"
+    },
+    {
+      "month": "2026-05",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-05-2026_31-05-2026.csv",
+      "sha256": "25a754dcb00e147c1385c2f95dd2b3b518f4d1a5794f1acabc77dfef1dff2c1a"
+    },
+    {
+      "month": "2026-06",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-06-2026_30-06-2026.csv",
+      "sha256": "4267405b2f50289661cbcdeaf9c41aaacba5b390cf2e9700869b02540e9178dc"
+    },
+    {
+      "month": "2026-07",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-07-2026_31-07-2026.csv",
+      "sha256": "9637239e112cc7a83d2f411d371d46b04cf6585c548904f2a9b35d00d456e0c1"
+    },
+    {
+      "month": "2026-08",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-08-2026_31-08-2026.csv",
+      "sha256": "e79f21acbc7df5643904807cd3eb4854ce1cf472e0dd8f1830002f6d0702bc10"
+    },
+    {
+      "month": "2026-09",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-09-2026_30-09-2026.csv",
+      "sha256": "050461f2519cb5e1aff3063d27c55e205ccf25aaa635eee65778413604e3b5be"
+    },
+    {
+      "month": "2026-10",
+      "url": "https://data.telangana.gov.in/sites/default/files/uploaded_resources/day_prices_between_01-10-2026_31-10-2026.csv",
+      "sha256": "1d5a68d6aabcb6f45cb8bcfec3b237589936e84cde0718b85479a61dbba4aa03"
+    }
+  ],
+  "city_basis": {
+    "city": "Hyderabad",
+    "AMC": "Gudimalkapur",
+    "yard": "Gudumalkapur",
+    "official_reference": "https://www.manage.gov.in/publications/reports/Farmers-market%20Facilitating%20Access%20to%20Market.pdf"
+  },
+  "retrieval_date": "2026-11-30",
+  "method": "Keep the exact committee, yard, commodity and variety names and codes in the filter. Model is the source field for modal price. Exclude non-positive prices and observations outside their daily minimum–maximum range. Keep one unambiguous price and arrivals value per date. Leave missing dates and grades open. Arrivals are in quintals."
+}
